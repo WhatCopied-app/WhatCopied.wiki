@@ -1,4 +1,4 @@
-## Access Issues
+## Limited Access
 
 On macOS 15.4 and above, you may encounter system permission controls for pasteboard access.
 
